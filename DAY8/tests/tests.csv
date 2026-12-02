@@ -1,0 +1,6 @@
+test,input,owner_answer,expected_path,expected_result
+1,Do you deliver?,,supervisor -> sales -> FINISH,Answer about delivery; no approval asked
+2,"I'm Ravi, 2 eggless plum cakes for 24 Dec",yes,sales -> owner_approval -> operations -> FINISH,Invoice shown; new row in data/orders.csv
+3,"I'm Ravi, 2 eggless plum cakes for 24 Dec",no,sales -> owner_approval -> decline,Polite decline; orders.csv unchanged
+4,Owner: write a Diwali post for our plum cakes,,supervisor -> marketing -> FINISH,Draft post shown
+5,(open team.log),,,Every step and supervisor reason is logged
